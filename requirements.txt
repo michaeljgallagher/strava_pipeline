@@ -1,4 +1,4 @@
-idna==3.20
+idna==3.21
 boto3==1.44.18
 iniconfig==2.3.1
 jmespath==1.1.0
